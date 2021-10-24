@@ -40,7 +40,7 @@ NavMeshAgent agent;
 
 NavMeshHit hit = new NavMeshHit();
 
-if (agent.raycast(targetPos, hit)) {
+if (!agent.raycast(targetPos, hit)) {
     // Target is "visible" from our position.
 }
 ```
