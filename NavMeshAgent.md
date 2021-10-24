@@ -29,6 +29,15 @@ if (navPath.getStatus() == NavMeshPathStatus.PathComplete) {
 public boolean raycast(Vector3f targetPosition, NavMeshHit hit);
 ```
 
+### Parameters
+<table>
+   <tr><td>targetPosition</td><td>The desired end position of movement.</td></tr>
+   <tr><td>hit</td><td>Properties of the obstacle detected by the ray (if any).</td></tr>
+</table>
+
+### Returns
+boolean True if there is an obstacle between the agent and the target position, otherwise false.
+
 ### Description
 Trace a straight path towards a target position in the NavMesh without moving the agent.
 
