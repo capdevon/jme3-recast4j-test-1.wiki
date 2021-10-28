@@ -1,7 +1,3 @@
-This component is attached to a mobile character in the game to allow it to navigate the Scene using the NavMesh.
-
-## NavMeshAgent.calculatePath
-
 ### Declaration
 ```java
 public boolean calculatePath(Vector3f targetPosition, NavMeshPath path);
