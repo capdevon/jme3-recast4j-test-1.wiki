@@ -1,1 +1,1 @@
-WIP
+[NavMeshAgent](https://github.com/capdevon/jme3-recast4j-test-1/wiki/NavMeshAgent)
