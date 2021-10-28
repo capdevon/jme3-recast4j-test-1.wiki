@@ -1,9 +1,20 @@
 This component is attached to a mobile character in the game to allow it to navigate the Scene using the NavMesh.
 
-## Methods
-[calculatePath](https://github.com/capdevon/jme3-recast4j-test-1/wiki/NavMeshAgent.calculatePath)
+## Public Methods
+<table>
+   <tr>
+      <td><a href="https://github.com/capdevon/jme3-recast4j-test-1/wiki/NavMeshAgent.calculatePath" target="_blank" >calculatePath</a>
+      </td>
+      <td>Calculate a path to a specified point and store the resulting path.</td>
+   </tr>
+   <tr>
+      <td><a href="https://github.com/capdevon/jme3-recast4j-test-1/wiki/NavMeshAgent.raycast" target="_blank" >raycast</a>
+      </td>
+      <td>Trace a straight path towards a target postion in the NavMesh without moving the agent.</td>
+   </tr>
+</table>
 
-[raycast](https://github.com/capdevon/jme3-recast4j-test-1/wiki/NavMeshAgent.raycast)
+
 
 
 
