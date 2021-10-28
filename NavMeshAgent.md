@@ -1,6 +1,6 @@
 This component is attached to a mobile character in the game to allow it to navigate the Scene using the NavMesh.
 
-## Public Methods
+### Public Methods
 <table>
    <tr>
       <td><a href="https://github.com/capdevon/jme3-recast4j-test-1/wiki/NavMeshAgent.calculatePath" target="_blank" >calculatePath</a>
