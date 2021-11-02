@@ -14,7 +14,7 @@ Sets or updates the destination thus triggering the calculation for a new path.
 Note that the path may not become available until after a few frames later. While the path is being computed, pathPending will be true. If a valid path becomes available then the agent will resume movement.
 
 ```java
-Vector3f targetPos = player.getLocalTranslation();
+Vector3f targetPos = player.getWorldTranslation();
 NavMeshAgent agent;
 agent.setDestination(targetPos);
 ```
