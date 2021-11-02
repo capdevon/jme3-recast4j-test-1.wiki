@@ -1,6 +1,6 @@
 ### Declaration
 ```java
-public boolean samplePosition(Vector3f center, float range, Vector3f result) {
+public boolean samplePosition(Vector3f center, float range, Vector3f result);
 ```
 
 ### Parameters
