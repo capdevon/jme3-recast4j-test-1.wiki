@@ -22,3 +22,11 @@ You can override the area type or specify that certain objects should be exclude
       <td>Use this to specify which GameObject (including the GameObject’s children) the markup should be applied to.</td>
    </tr>
 </table>
+
+```java
+Node worldMap = ...;
+NavMeshBuildMarkup markup = new NavMeshBuildMarkup(worldMap.getChild("door_green"), JmeAreaMods.AREAMOD_DOOR);
+
+JmeGeomProviderBuilder m_gbuilder = new JmeGeomProviderBuilder(worldMap);
+JmeInputGeomProvider m_geom = m_gbuilder.build(JmeAreaMods.AREAMOD_GROUND, Arrays.asList(markup), new ArrayList<>());
+```
